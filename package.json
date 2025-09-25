@@ -18,9 +18,9 @@
   "dependencies": {
     "@tanstack/react-query": "^5.62.10",
     "axios": "^1.7.9",
-    "next": "14.2.21",
-    "react": "^18",
-    "react-dom": "^18",
+    "next": "15.5.4",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
     "sonner": "^1.7.1",
     "universal-cookie": "6.1.1"
   },
